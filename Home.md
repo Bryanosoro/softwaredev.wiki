@@ -1,18 +1,19 @@
-**TUK Lost and Found Information System**
+# TUK Lost and Found Information System
 # Overview
 The Lost and Found Information System is a web-based application that provides an efficient and user-friendly online platform for individuals to post information about lost and found items. The system aims to facilitate the reuniting of lost items with their rightful owners and enhance communication between those who have lost items and those who have found them. This wiki serves as a comprehensive guide to understand the project's features, functionalities, and how to contribute.
 
 # Table of Contents
-•	Getting Started
-•	Installation
-•	Deployment
-•	Features
-•	Management Site
-•	Public Site
-•	Contributing
-•	Development Setup
-•	Bug Reports and Feature Requests
-•	License
+1. •Getting Started
+1. •Installation
+1. •Deployment
+1. •Features
+1. •Management Site
+1. •Public Site
+1. •Contributing
+1. •Development Setup
+1. •Bug Reports and Feature Requests
+1. •License
+
 # Getting Started
 1. Download and Install any local web server such as XAMPP.
 2. Download the source code zip file from my github.
@@ -58,27 +59,27 @@ To deploy the Lost and Found Information System to a live server or cloud platfo
 # Features
 The Lost and Found Information System comprises two main modules: the Management Site and the Public Site. Below is an overview of their features.
 
- ** A.Management Site**
+## A.Management Site
 The Management Site is accessible only to authorized administrators and staff users. It provides the following functionalities:
 
-	User authentication: Administrators and staff users must log in to access the Management Site.
-	Dashboard: An overview of essential system information, such as the number of items posted, categories, and messages.
-	Category Management: Administrators can add, view, update, and delete item categories.
-	Item Management: Administrators can add, view, update, and delete lost and found items.
-	User Management: Administrators can manage user accounts, including adding, viewing, updating, and deleting users.
-	Messages Management: Administrators can view and manage messages or inquiries sent through the Public Site.
-	Page Management: Administrators can update content on the Public Site, such as the home page and the "About Us" page.
-	System Configuration: Administrators can update system-wide information, such as contact details and organization name.
- ** B.Public Site**
+1.      User authentication: Administrators and staff users must log in to access the Management Site.
+1. 	Dashboard: An overview of essential system information, such as the number of items posted, categories, and messages.
+1. 	Category Management: Administrators can add, view, update, and delete item categories.
+1. 	Item Management: Administrators can add, view, update, and delete lost and found items.
+1. 	User Management: Administrators can manage user accounts, including adding, viewing, updating, and deleting users.
+1. 	Messages Management: Administrators can view and manage messages or inquiries sent through the Public Site.
+1. 	Page Management: Administrators can update content on the Public Site, such as the home page and the "About Us" page.
+1. 	System Configuration: Administrators can update system-wide information, such as contact details and organization name.
+## B.Public Site
 The Public Site is accessible to all visitors. It provides the following functionalities:
 
-	View All Published Lost and Found Items: A comprehensive list of all published lost and found items, including detailed information.
-	Filter Items by Category: Visitors can filter items based on their category of interest.
-	Post Found Item: Visitors can post information about items they have found and wish to return to their rightful owners (subject to approval).
-	"About Us" Page: Information about the Lost and Found Information System's mission and organization.
-	Contact Information: Multiple ways to get in touch with the system administrators for inquiries or assistance.
-	Contributing
-	We welcome contributions to the Lost and Found Information System project. Here's how you can contribute:
+1. 	View All Published Lost and Found Items: A comprehensive list of all published lost and found items, including detailed information.
+1. 	Filter Items by Category: Visitors can filter items based on their category of interest.
+1. 	Post Found Item: Visitors can post information about items they have found and wish to return to their rightful owners (subject to approval).
+1. 	"About Us" Page: Information about the Lost and Found Information System's mission and organization.
+1. 	Contact Information: Multiple ways to get in touch with the system administrators for inquiries or assistance.
+# Contributing
+We welcome contributions to the Lost and Found Information System project;https://github.com/Bryanosoro/softwaredev.wiki.git
 
 # Development Setup
 For developers interested in contributing code,do so through; https://github.com/Bryanosoro/softwaredev
@@ -89,4 +90,4 @@ If you encounter any bugs or have feature requests, please submit them through t
 # License
 The Lost and Found Information System is open-source software licensed under the MIT License. Feel free to use, modify, and distribute it in accordance with the terms of the license.
 
-For more detailed documentation and guides, please visit the project's GitHub repository here.https://github.com/Bryanosoro/softwaredev
+For more detailed documentation and guides, please visit the project's GitHub repository here.https://github.com/Bryanosoro/softwaredev.

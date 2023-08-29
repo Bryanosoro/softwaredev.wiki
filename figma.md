@@ -1,1 +1,0 @@
-https://www.figma.com/file/pVx5Yff66Mt1QSEZvwefQn/Untitled?type=design&node-id=0%3A1&mode=design&t=WLGcB4eTwUAnV9wP-1
